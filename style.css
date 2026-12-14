@@ -9,7 +9,7 @@ body{
 .hero-container{
     position: relative;
     width: 100%;
-    height: 50vh;
+    height: 40vh;
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -52,4 +52,10 @@ body{
 .conteudo-texto p{
     font-size: 1.25rem;
     line-height: 1.5;
+}
+.fotos_container{
+    width: 100%;
+    height: 60vh;
+    background-color:rgb(222, 177, 135);
+    display:inline-flex;
 }
