@@ -76,9 +76,9 @@ body {
 /* Informações */
 .Informações {
     display: flex;
-    justify-content:right;
+    justify-content:center;
     flex-wrap: wrap;
-    gap: 40px;
+    gap: 60px;
     padding: 60px;
     background-color: blanchedalmond;
     height: 620px;
@@ -87,18 +87,45 @@ body {
 }
 
 .Informações img {
+    position: relative;
+    left: 100px;
+    top: 100px;
+    gap: 50px;
     width: 150px;
     max-width: 100%;
     height: 150px;
     object-fit: cover;
-
-    background-color: white;
 }
+.Informações div{
+    position: relative;
+    left: -300px;
+    color: brown;
+}
+.Informações ul{
+    position: relative;
+    top: 80px;
+    left: -600px;
+    font-size: 18px;
+    color: brown;
+}
+#foto1{
+    transform: rotate(-7deg);
+}
+#foto2{
+    transform: rotate(6deg);
+}
+#foto3{
+    transform: rotate(-5deg);
+}
+/*.lista{
+    position: relative;
+    left: 10px;
+}*/
 
 /* RESPONSIVIDADE */
 
 /* Para celulares */
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 615px) {
 
     .hero-container {
         height: 300px;
@@ -125,8 +152,5 @@ body {
     .Informações {
         flex-direction: column;
         align-items: center;
-    }
-    #lista{
-        margin-left: 40px;
     }
 
